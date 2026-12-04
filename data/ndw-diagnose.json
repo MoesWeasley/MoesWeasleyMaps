@@ -1,20 +1,20 @@
 {
- "updated": 1796386211,
+ "updated": 1796394278,
  "bronnen": {
   "veiligheidsgerelateerde_informatie_srti": {
-   "records": 207,
-   "met_locatie": 206,
+   "records": 214,
+   "met_locatie": 213,
    "types": {
-    "VehicleObstruction": 177,
-    "GeneralObstruction": 17,
-    "Accident": 12,
+    "VehicleObstruction": 185,
+    "GeneralObstruction": 19,
+    "Accident": 9,
     "PoorEnvironmentConditions": 1
    },
-   "bytes": 570211,
+   "bytes": 601315,
    "met_locatie_per_type": {
-    "VehicleObstruction": 177,
-    "GeneralObstruction": 17,
-    "Accident": 12
+    "VehicleObstruction": 185,
+    "GeneralObstruction": 19,
+    "Accident": 9
    },
    "voorbeeld_zonder_locatie": {
     "PoorEnvironmentConditions": [
@@ -47,29 +47,29 @@
    }
   },
   "actueel_beeld": {
-   "records": 1133,
-   "met_locatie": 1127,
+   "records": 1107,
+   "met_locatie": 1101,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 787,
-    "VehicleObstruction": 178,
-    "SpeedManagement": 72,
-    "AbnormalTraffic": 9,
-    "ReroutingManagement": 37,
-    "GeneralObstruction": 18,
-    "Accident": 12,
-    "GeneralNetworkManagement": 19,
+    "RoadOrCarriagewayOrLaneManagement": 738,
+    "AbnormalTraffic": 44,
+    "VehicleObstruction": 185,
+    "SpeedManagement": 69,
+    "ReroutingManagement": 34,
+    "GeneralObstruction": 19,
+    "Accident": 9,
+    "GeneralNetworkManagement": 8,
     "PoorEnvironmentConditions": 1
    },
-   "bytes": 3500992,
+   "bytes": 3438646,
    "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 782,
-    "VehicleObstruction": 178,
-    "SpeedManagement": 72,
-    "AbnormalTraffic": 9,
-    "ReroutingManagement": 37,
-    "GeneralObstruction": 18,
-    "Accident": 12,
-    "GeneralNetworkManagement": 19
+    "RoadOrCarriagewayOrLaneManagement": 733,
+    "AbnormalTraffic": 44,
+    "VehicleObstruction": 185,
+    "SpeedManagement": 69,
+    "ReroutingManagement": 34,
+    "GeneralObstruction": 19,
+    "Accident": 9,
+    "GeneralNetworkManagement": 8
    },
    "voorbeeld_zonder_locatie": {
     "RoadOrCarriagewayOrLaneManagement": [
@@ -139,18 +139,18 @@
    }
   },
   "tijdelijke_verkeersmaatregelen_afsluitingen": {
-   "records": 635,
-   "met_locatie": 630,
+   "records": 593,
+   "met_locatie": 588,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 579,
-    "ReroutingManagement": 37,
-    "GeneralNetworkManagement": 19
+    "RoadOrCarriagewayOrLaneManagement": 551,
+    "ReroutingManagement": 34,
+    "GeneralNetworkManagement": 8
    },
-   "bytes": 1821709,
+   "bytes": 1707997,
    "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 574,
-    "ReroutingManagement": 37,
-    "GeneralNetworkManagement": 19
+    "RoadOrCarriagewayOrLaneManagement": 546,
+    "ReroutingManagement": 34,
+    "GeneralNetworkManagement": 8
    },
    "voorbeeld_zonder_locatie": {
     "RoadOrCarriagewayOrLaneManagement": [
