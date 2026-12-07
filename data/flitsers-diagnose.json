@@ -1,12 +1,13 @@
 {
- "updated": 1796530671,
+ "updated": 1796618173,
  "log": [
-  "https://overpass-api.de/api/interpreter poging 1: HTTPError: HTTP Error 502: Bad Gateway (1s)",
-  "https://overpass-api.de/api/interpreter poging 2: HTTPError: HTTP Error 502: Bad Gateway (0s)",
-  "https://overpass.private.coffee/api/interpreter poging 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0) (1s)",
-  "https://overpass.private.coffee/api/interpreter poging 2: JSONDecodeError: Expecting value: line 1 column 1 (char 0) (0s)",
-  "https://overpass.kumi.systems/api/interpreter poging 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0) (2s)",
-  "https://overpass.kumi.systems/api/interpreter poging 2: JSONDecodeError: Expecting value: line 1 column 1 (char 0) (0s)"
+  "https://overpass-api.de/api/interpreter: ok in 75s, 14169 elementen"
  ],
- "resultaat": "Overpass niet bereikbaar; oude data blijft staan."
+ "resultaat": "ok",
+ "flitsers": 2579,
+ "per_soort": {
+  "vast": 2162,
+  "roodlicht": 417
+ },
+ "trajectcontroles": 189
 }
