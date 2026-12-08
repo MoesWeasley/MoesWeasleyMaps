@@ -1,48 +1,51 @@
 {
- "updated": 1796698901,
+ "updated": 1796703042,
  "bronnen": {
   "veiligheidsgerelateerde_informatie_srti": {
-   "records": 69,
-   "met_locatie": 69,
+   "records": 52,
+   "met_locatie": 52,
    "types": {
-    "VehicleObstruction": 67,
-    "MaintenanceWorks": 2
+    "VehicleObstruction": 47,
+    "MaintenanceWorks": 4,
+    "GeneralObstruction": 1
    },
-   "bytes": 187458,
+   "bytes": 143625,
    "met_locatie_per_type": {
-    "VehicleObstruction": 67,
-    "MaintenanceWorks": 2
+    "VehicleObstruction": 47,
+    "MaintenanceWorks": 4,
+    "GeneralObstruction": 1
    }
   },
   "actueel_beeld": {
-   "records": 1040,
-   "met_locatie": 1032,
+   "records": 866,
+   "met_locatie": 860,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 786,
-    "VehicleObstruction": 67,
-    "SpeedManagement": 102,
-    "ReroutingManagement": 76,
-    "GeneralNetworkManagement": 4,
-    "GeneralInstructionOrMessageToRoadUsers": 1,
-    "MaintenanceWorks": 2,
+    "RoadOrCarriagewayOrLaneManagement": 691,
+    "SpeedManagement": 69,
+    "ReroutingManagement": 47,
+    "VehicleObstruction": 47,
+    "MaintenanceWorks": 4,
+    "GeneralNetworkManagement": 5,
     "AbnormalTraffic": 1,
+    "GeneralObstruction": 1,
     "ServiceDisruption": 1
    },
-   "bytes": 3395590,
+   "bytes": 2751831,
    "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 778,
-    "VehicleObstruction": 67,
-    "SpeedManagement": 102,
-    "ReroutingManagement": 76,
-    "GeneralNetworkManagement": 4,
-    "GeneralInstructionOrMessageToRoadUsers": 1,
-    "MaintenanceWorks": 2,
+    "RoadOrCarriagewayOrLaneManagement": 685,
+    "SpeedManagement": 69,
+    "ReroutingManagement": 47,
+    "VehicleObstruction": 47,
+    "MaintenanceWorks": 4,
+    "GeneralNetworkManagement": 5,
     "AbnormalTraffic": 1,
+    "GeneralObstruction": 1,
     "ServiceDisruption": 1
    },
    "voorbeeld_zonder_locatie": {
     "RoadOrCarriagewayOrLaneManagement": [
      "situationRecord",
+     "situationRecordCreationReference",
      "situationRecordCreationTime",
      "situationRecordVersionTime",
      "probabilityOfOccurrence",
@@ -55,14 +58,11 @@
      "validityTimeSpecification",
      "overallStartTime",
      "overallEndTime",
-     "validPeriod",
-     "startOfPeriod",
-     "endOfPeriod",
+     "impact",
+     "numberOfLanesRestricted",
+     "numberOfOperationalLanes",
      "cause",
-     "causeDescription",
      "causeType",
-     "generalPublicComment",
-     "comment",
      "locationReference",
      "supplementaryPositionalDescription",
      "carriageway",
@@ -83,24 +83,23 @@
    }
   },
   "tijdelijke_verkeersmaatregelen_afsluitingen": {
-   "records": 741,
-   "met_locatie": 733,
+   "records": 621,
+   "met_locatie": 615,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 660,
-    "ReroutingManagement": 76,
-    "GeneralNetworkManagement": 4,
-    "GeneralInstructionOrMessageToRoadUsers": 1
+    "RoadOrCarriagewayOrLaneManagement": 569,
+    "ReroutingManagement": 47,
+    "GeneralNetworkManagement": 5
    },
-   "bytes": 2314791,
+   "bytes": 1837594,
    "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 652,
-    "ReroutingManagement": 76,
-    "GeneralNetworkManagement": 4,
-    "GeneralInstructionOrMessageToRoadUsers": 1
+    "RoadOrCarriagewayOrLaneManagement": 563,
+    "ReroutingManagement": 47,
+    "GeneralNetworkManagement": 5
    },
    "voorbeeld_zonder_locatie": {
     "RoadOrCarriagewayOrLaneManagement": [
      "situationRecord",
+     "situationRecordCreationReference",
      "situationRecordCreationTime",
      "situationRecordVersionTime",
      "probabilityOfOccurrence",
@@ -113,14 +112,11 @@
      "validityTimeSpecification",
      "overallStartTime",
      "overallEndTime",
-     "validPeriod",
-     "startOfPeriod",
-     "endOfPeriod",
+     "impact",
+     "numberOfLanesRestricted",
+     "numberOfOperationalLanes",
      "cause",
-     "causeDescription",
      "causeType",
-     "generalPublicComment",
-     "comment",
      "locationReference",
      "supplementaryPositionalDescription",
      "carriageway",
