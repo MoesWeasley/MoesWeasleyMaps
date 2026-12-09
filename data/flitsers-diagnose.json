@@ -1,8 +1,8 @@
 {
- "updated": 1796704020,
+ "updated": 1796791879,
  "log": [
   "https://overpass-api.de/api/interpreter poging 1: HTTPError: HTTP Error 502: Bad Gateway (1s)",
-  "https://overpass-api.de/api/interpreter: ok in 67s, 14169 elementen"
+  "https://overpass-api.de/api/interpreter: ok in 53s, 14170 elementen"
  ],
  "resultaat": "ok",
  "flitsers": 2579,
