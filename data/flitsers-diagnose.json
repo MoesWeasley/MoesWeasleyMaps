@@ -1,12 +1,13 @@
 {
- "updated": 1797587085,
+ "updated": 1797671981,
  "log": [
-  "https://overpass-api.de/api/interpreter poging 1: URLError: <urlopen error [Errno 101] Network is unreachable> (0s)",
-  "https://overpass-api.de/api/interpreter poging 2: URLError: <urlopen error [Errno 101] Network is unreachable> (0s)",
-  "https://overpass.private.coffee/api/interpreter poging 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0) (1s)",
-  "https://overpass.private.coffee/api/interpreter poging 2: JSONDecodeError: Expecting value: line 1 column 1 (char 0) (1s)",
-  "https://overpass.kumi.systems/api/interpreter poging 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0) (1s)",
-  "https://overpass.kumi.systems/api/interpreter poging 2: JSONDecodeError: Expecting value: line 1 column 1 (char 0) (1s)"
+  "https://overpass-api.de/api/interpreter: ok in 59s, 14255 elementen"
  ],
- "resultaat": "Overpass niet bereikbaar; oude data blijft staan."
+ "resultaat": "ok",
+ "flitsers": 2594,
+ "per_soort": {
+  "vast": 2177,
+  "roodlicht": 417
+ },
+ "trajectcontroles": 191
 }
