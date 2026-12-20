@@ -1,44 +1,69 @@
 {
- "updated": 1797794179,
+ "updated": 1797809257,
  "bronnen": {
   "veiligheidsgerelateerde_informatie_srti": {
-   "records": 71,
-   "met_locatie": 71,
+   "records": 48,
+   "met_locatie": 47,
    "types": {
-    "VehicleObstruction": 64,
-    "Accident": 3,
-    "GeneralObstruction": 4
+    "VehicleObstruction": 42,
+    "GeneralObstruction": 5,
+    "PoorEnvironmentConditions": 1
    },
-   "bytes": 200743,
+   "bytes": 132920,
    "met_locatie_per_type": {
-    "VehicleObstruction": 64,
-    "Accident": 3,
-    "GeneralObstruction": 4
+    "VehicleObstruction": 42,
+    "GeneralObstruction": 5
+   },
+   "voorbeeld_zonder_locatie": {
+    "PoorEnvironmentConditions": [
+     "situationRecord",
+     "situationRecordCreationTime",
+     "situationRecordVersionTime",
+     "probabilityOfOccurrence",
+     "safetyRelatedMessage",
+     "source",
+     "sourceName",
+     "values",
+     "value",
+     "validity",
+     "validityStatus",
+     "validityTimeSpecification",
+     "overallStartTime",
+     "overallEndTime",
+     "validPeriod",
+     "startOfPeriod",
+     "endOfPeriod",
+     "locationReference",
+     "alertCArea",
+     "alertCLocationCountryCode",
+     "alertCLocationTableNumber",
+     "alertCLocationTableVersion",
+     "areaLocation",
+     "specificLocation",
+     "poorEnvironmentType"
+    ]
    }
   },
   "actueel_beeld": {
-   "records": 476,
-   "met_locatie": 471,
+   "records": 437,
+   "met_locatie": 431,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 285,
-    "SpeedManagement": 72,
-    "VehicleObstruction": 64,
-    "ReroutingManagement": 36,
-    "AbnormalTraffic": 8,
-    "GeneralObstruction": 4,
-    "GeneralNetworkManagement": 4,
-    "Accident": 3
-   },
-   "bytes": 1778968,
-   "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 281,
-    "SpeedManagement": 72,
-    "VehicleObstruction": 64,
-    "ReroutingManagement": 36,
+    "RoadOrCarriagewayOrLaneManagement": 280,
+    "SpeedManagement": 70,
+    "GeneralObstruction": 5,
+    "ReroutingManagement": 32,
+    "VehicleObstruction": 42,
     "AbnormalTraffic": 7,
-    "GeneralObstruction": 4,
-    "GeneralNetworkManagement": 4,
-    "Accident": 3
+    "PoorEnvironmentConditions": 1
+   },
+   "bytes": 1657886,
+   "met_locatie_per_type": {
+    "RoadOrCarriagewayOrLaneManagement": 276,
+    "SpeedManagement": 70,
+    "GeneralObstruction": 5,
+    "ReroutingManagement": 32,
+    "VehicleObstruction": 42,
+    "AbnormalTraffic": 6
    },
    "voorbeeld_zonder_locatie": {
     "RoadOrCarriagewayOrLaneManagement": [
@@ -109,22 +134,47 @@
      "alertCLocation",
      "specificLocation",
      "abnormalTrafficType"
+    ],
+    "PoorEnvironmentConditions": [
+     "situationRecord",
+     "situationRecordCreationTime",
+     "situationRecordVersionTime",
+     "probabilityOfOccurrence",
+     "safetyRelatedMessage",
+     "source",
+     "sourceName",
+     "values",
+     "value",
+     "validity",
+     "validityStatus",
+     "validityTimeSpecification",
+     "overallStartTime",
+     "overallEndTime",
+     "validPeriod",
+     "startOfPeriod",
+     "endOfPeriod",
+     "locationReference",
+     "alertCArea",
+     "alertCLocationCountryCode",
+     "alertCLocationTableNumber",
+     "alertCLocationTableVersion",
+     "areaLocation",
+     "specificLocation",
+     "poorEnvironmentType"
     ]
    }
   },
   "tijdelijke_verkeersmaatregelen_afsluitingen": {
-   "records": 187,
-   "met_locatie": 183,
+   "records": 174,
+   "met_locatie": 170,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 147,
-    "ReroutingManagement": 36,
-    "GeneralNetworkManagement": 4
+    "RoadOrCarriagewayOrLaneManagement": 142,
+    "ReroutingManagement": 32
    },
-   "bytes": 768851,
+   "bytes": 727700,
    "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 143,
-    "ReroutingManagement": 36,
-    "GeneralNetworkManagement": 4
+    "RoadOrCarriagewayOrLaneManagement": 138,
+    "ReroutingManagement": 32
    },
    "voorbeeld_zonder_locatie": {
     "RoadOrCarriagewayOrLaneManagement": [
