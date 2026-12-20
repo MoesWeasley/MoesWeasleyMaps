@@ -1,47 +1,39 @@
 {
- "updated": 1797721090,
+ "updated": 1797731475,
  "bronnen": {
   "veiligheidsgerelateerde_informatie_srti": {
-   "records": 57,
-   "met_locatie": 57,
+   "records": 35,
+   "met_locatie": 35,
    "types": {
-    "VehicleObstruction": 46,
-    "GeneralObstruction": 5,
-    "Accident": 5,
-    "MaintenanceWorks": 1
+    "VehicleObstruction": 34,
+    "Accident": 1
    },
-   "bytes": 156112,
+   "bytes": 97203,
    "met_locatie_per_type": {
-    "VehicleObstruction": 46,
-    "GeneralObstruction": 5,
-    "Accident": 5,
-    "MaintenanceWorks": 1
+    "VehicleObstruction": 34,
+    "Accident": 1
    }
   },
   "actueel_beeld": {
-   "records": 469,
-   "met_locatie": 463,
+   "records": 445,
+   "met_locatie": 439,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 292,
+    "RoadOrCarriagewayOrLaneManagement": 290,
     "SpeedManagement": 74,
-    "VehicleObstruction": 46,
-    "GeneralObstruction": 5,
+    "VehicleObstruction": 34,
     "ReroutingManagement": 37,
     "AbnormalTraffic": 8,
-    "Accident": 5,
-    "MaintenanceWorks": 1,
+    "Accident": 1,
     "GeneralNetworkManagement": 1
    },
-   "bytes": 1764557,
+   "bytes": 1696217,
    "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 287,
+    "RoadOrCarriagewayOrLaneManagement": 285,
     "SpeedManagement": 74,
-    "VehicleObstruction": 46,
-    "GeneralObstruction": 5,
+    "VehicleObstruction": 34,
     "ReroutingManagement": 37,
     "AbnormalTraffic": 7,
-    "Accident": 5,
-    "MaintenanceWorks": 1,
+    "Accident": 1,
     "GeneralNetworkManagement": 1
    },
    "voorbeeld_zonder_locatie": {
@@ -117,16 +109,16 @@
    }
   },
   "tijdelijke_verkeersmaatregelen_afsluitingen": {
-   "records": 193,
-   "met_locatie": 188,
+   "records": 191,
+   "met_locatie": 186,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 155,
+    "RoadOrCarriagewayOrLaneManagement": 153,
     "ReroutingManagement": 37,
     "GeneralNetworkManagement": 1
    },
-   "bytes": 796375,
+   "bytes": 786944,
    "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 150,
+    "RoadOrCarriagewayOrLaneManagement": 148,
     "ReroutingManagement": 37,
     "GeneralNetworkManagement": 1
    },
