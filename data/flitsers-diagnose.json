@@ -1,12 +1,12 @@
 {
- "updated": 1797671981,
+ "updated": 1797758953,
  "log": [
-  "https://overpass-api.de/api/interpreter: ok in 59s, 14255 elementen"
+  "https://overpass-api.de/api/interpreter: ok in 69s, 14256 elementen"
  ],
  "resultaat": "ok",
- "flitsers": 2594,
+ "flitsers": 2595,
  "per_soort": {
-  "vast": 2177,
+  "vast": 2178,
   "roodlicht": 417
  },
  "trajectcontroles": 191
