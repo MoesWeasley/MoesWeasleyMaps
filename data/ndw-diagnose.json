@@ -1,40 +1,44 @@
 {
- "updated": 1798079388,
+ "updated": 1798107004,
  "bronnen": {
   "veiligheidsgerelateerde_informatie_srti": {
-   "records": 21,
-   "met_locatie": 21,
+   "records": 101,
+   "met_locatie": 101,
    "types": {
-    "VehicleObstruction": 20,
-    "GeneralObstruction": 1
+    "GeneralObstruction": 18,
+    "VehicleObstruction": 76,
+    "Accident": 7
    },
-   "bytes": 59197,
+   "bytes": 288620,
    "met_locatie_per_type": {
-    "VehicleObstruction": 20,
-    "GeneralObstruction": 1
+    "GeneralObstruction": 18,
+    "VehicleObstruction": 76,
+    "Accident": 7
    }
   },
   "actueel_beeld": {
-   "records": 364,
-   "met_locatie": 359,
+   "records": 508,
+   "met_locatie": 502,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 240,
-    "SpeedManagement": 71,
+    "GeneralObstruction": 18,
+    "RoadOrCarriagewayOrLaneManagement": 302,
+    "VehicleObstruction": 76,
+    "SpeedManagement": 68,
+    "ReroutingManagement": 24,
+    "AbnormalTraffic": 8,
+    "Accident": 7,
+    "GeneralNetworkManagement": 5
+   },
+   "bytes": 1827312,
+   "met_locatie_per_type": {
+    "GeneralObstruction": 18,
+    "RoadOrCarriagewayOrLaneManagement": 297,
+    "VehicleObstruction": 76,
+    "SpeedManagement": 68,
     "ReroutingManagement": 24,
     "AbnormalTraffic": 7,
-    "VehicleObstruction": 20,
-    "GeneralObstruction": 1,
-    "GeneralNetworkManagement": 1
-   },
-   "bytes": 1351268,
-   "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 236,
-    "SpeedManagement": 71,
-    "ReroutingManagement": 24,
-    "AbnormalTraffic": 6,
-    "VehicleObstruction": 20,
-    "GeneralObstruction": 1,
-    "GeneralNetworkManagement": 1
+    "Accident": 7,
+    "GeneralNetworkManagement": 5
    },
    "voorbeeld_zonder_locatie": {
     "RoadOrCarriagewayOrLaneManagement": [
@@ -109,18 +113,18 @@
    }
   },
   "tijdelijke_verkeersmaatregelen_afsluitingen": {
-   "records": 142,
-   "met_locatie": 138,
+   "records": 151,
+   "met_locatie": 147,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 117,
+    "RoadOrCarriagewayOrLaneManagement": 122,
     "ReroutingManagement": 24,
-    "GeneralNetworkManagement": 1
+    "GeneralNetworkManagement": 5
    },
-   "bytes": 614957,
+   "bytes": 642316,
    "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 113,
+    "RoadOrCarriagewayOrLaneManagement": 118,
     "ReroutingManagement": 24,
-    "GeneralNetworkManagement": 1
+    "GeneralNetworkManagement": 5
    },
    "voorbeeld_zonder_locatie": {
     "RoadOrCarriagewayOrLaneManagement": [
