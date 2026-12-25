@@ -1,43 +1,39 @@
 {
- "updated": 1798152420,
+ "updated": 1798167689,
  "bronnen": {
   "veiligheidsgerelateerde_informatie_srti": {
-   "records": 45,
-   "met_locatie": 45,
+   "records": 19,
+   "met_locatie": 19,
    "types": {
-    "GeneralObstruction": 4,
-    "VehicleObstruction": 36,
-    "Accident": 5
+    "VehicleObstruction": 18,
+    "Accident": 1
    },
-   "bytes": 127170,
+   "bytes": 51290,
    "met_locatie_per_type": {
-    "GeneralObstruction": 4,
-    "VehicleObstruction": 36,
-    "Accident": 5
+    "VehicleObstruction": 18,
+    "Accident": 1
    }
   },
   "actueel_beeld": {
-   "records": 390,
-   "met_locatie": 385,
+   "records": 362,
+   "met_locatie": 357,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 246,
+    "RoadOrCarriagewayOrLaneManagement": 244,
     "SpeedManagement": 67,
     "ReroutingManagement": 24,
     "AbnormalTraffic": 7,
-    "VehicleObstruction": 36,
-    "GeneralObstruction": 4,
-    "Accident": 5,
+    "VehicleObstruction": 18,
+    "Accident": 1,
     "GeneralNetworkManagement": 1
    },
-   "bytes": 1427387,
+   "bytes": 1343552,
    "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 242,
+    "RoadOrCarriagewayOrLaneManagement": 240,
     "SpeedManagement": 67,
     "ReroutingManagement": 24,
     "AbnormalTraffic": 6,
-    "VehicleObstruction": 36,
-    "GeneralObstruction": 4,
-    "Accident": 5,
+    "VehicleObstruction": 18,
+    "Accident": 1,
     "GeneralNetworkManagement": 1
    },
    "voorbeeld_zonder_locatie": {
@@ -113,16 +109,16 @@
    }
   },
   "tijdelijke_verkeersmaatregelen_afsluitingen": {
-   "records": 145,
-   "met_locatie": 141,
+   "records": 144,
+   "met_locatie": 140,
    "types": {
-    "RoadOrCarriagewayOrLaneManagement": 120,
+    "RoadOrCarriagewayOrLaneManagement": 119,
     "ReroutingManagement": 24,
     "GeneralNetworkManagement": 1
    },
-   "bytes": 628578,
+   "bytes": 624624,
    "met_locatie_per_type": {
-    "RoadOrCarriagewayOrLaneManagement": 116,
+    "RoadOrCarriagewayOrLaneManagement": 115,
     "ReroutingManagement": 24,
     "GeneralNetworkManagement": 1
    },
