@@ -1,40 +1,48 @@
 {
- "updated": 1798318154,
+ "updated": 1798331925,
  "bronnen": {
   "veiligheidsgerelateerde_informatie_srti": {
-   "records": 63,
-   "met_locatie": 63,
+   "records": 39,
+   "met_locatie": 39,
    "types": {
-    "VehicleObstruction": 50,
-    "GeneralObstruction": 13
+    "VehicleObstruction": 34,
+    "MaintenanceWorks": 1,
+    "Accident": 1,
+    "GeneralObstruction": 3
    },
-   "bytes": 176478,
+   "bytes": 109267,
    "met_locatie_per_type": {
-    "VehicleObstruction": 50,
-    "GeneralObstruction": 13
+    "VehicleObstruction": 34,
+    "MaintenanceWorks": 1,
+    "Accident": 1,
+    "GeneralObstruction": 3
    }
   },
   "actueel_beeld": {
-   "records": 413,
-   "met_locatie": 408,
+   "records": 389,
+   "met_locatie": 384,
    "types": {
     "RoadOrCarriagewayOrLaneManagement": 251,
     "SpeedManagement": 67,
-    "VehicleObstruction": 50,
-    "GeneralObstruction": 13,
+    "VehicleObstruction": 34,
+    "MaintenanceWorks": 1,
     "ReroutingManagement": 24,
     "AbnormalTraffic": 7,
-    "GeneralNetworkManagement": 1
+    "GeneralNetworkManagement": 1,
+    "GeneralObstruction": 3,
+    "Accident": 1
    },
-   "bytes": 1489911,
+   "bytes": 1422700,
    "met_locatie_per_type": {
     "RoadOrCarriagewayOrLaneManagement": 247,
     "SpeedManagement": 67,
-    "VehicleObstruction": 50,
-    "GeneralObstruction": 13,
+    "VehicleObstruction": 34,
+    "MaintenanceWorks": 1,
     "ReroutingManagement": 24,
     "AbnormalTraffic": 6,
-    "GeneralNetworkManagement": 1
+    "GeneralNetworkManagement": 1,
+    "GeneralObstruction": 3,
+    "Accident": 1
    },
    "voorbeeld_zonder_locatie": {
     "RoadOrCarriagewayOrLaneManagement": [
